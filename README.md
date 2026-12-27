@@ -2,7 +2,7 @@
 
 > Tools that bring Windows habits to macOS for people who switched from a PC.
 
-![Entries](https://img.shields.io/badge/entries-21-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-22-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Belongs here: macOS apps that restore a behaviour people know from Windows, such as window snapping, a taskbar and Start menu, Alt+Tab between windows, PC keyboard and mouse behaviour, clipboard history, a dual-pane file manager or a Notepad-style editor, plus tools for running or reaching Windows from a Mac. Open-source and closed-source apps are both accepted as long as they are maintained. Does not belong here: general Mac apps with no link to a Windows habit, tools that do not run on macOS and abandoned projects.
 
@@ -40,6 +40,7 @@ A taskbar, a Start menu, Dock previews and menu bar icons that behave like the W
 
 Key remapping, scroll direction and pointer behaviour for PC keyboards and mice.
 
+- [Glide for Mac](https://katalog.nks-hub.cz/en/entries/glide-for-mac) - Native macOS mouse utility that reverses external scroll direction independently of the trackpad, adds 21 window snap layouts, Option+Tab window switching, and mouse gestures. · [web](https://www.glidemac.com/en/)
 - [Karabiner-Elements](https://katalog.nks-hub.cz/en/entries/karabiner-elements) - Remaps keys and modifier combinations across the whole system, for example to swap Command and Control on a PC keyboard. · [web](https://karabiner-elements.pqrs.org/) · [repo](https://github.com/pqrs-org/Karabiner-Elements) ![stars](https://img.shields.io/github/stars/pqrs-org/Karabiner-Elements?style=flat)
 - [LinearMouse](https://katalog.nks-hub.cz/en/entries/linearmouse) - Sets scroll direction, pointer speed and acceleration separately for each mouse and trackpad and remaps mouse buttons. · [web](https://linearmouse.app/) · [repo](https://github.com/linearmouse/linearmouse) ![stars](https://img.shields.io/github/stars/linearmouse/linearmouse?style=flat)
 - [Mos](https://katalog.nks-hub.cz/en/entries/mos) - Smooths mouse wheel scrolling and reverses its direction independently of the trackpad. · [web](https://mos.caldis.me/) · [repo](https://github.com/Caldis/Mos) ![stars](https://img.shields.io/github/stars/Caldis/Mos?style=flat)
