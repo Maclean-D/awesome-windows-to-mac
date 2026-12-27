@@ -1,0 +1,30 @@
+{
+  "name": "Glide for Mac",
+  "url": "https://www.glidemac.com/en/",
+  "description": "Native macOS mouse utility that reverses external scroll direction independently of the trackpad, adds 21 window snap layouts, Option+Tab window switching, and mouse gestures.",
+  "kind": "software",
+  "section": "keyboard-mouse",
+  "alsoIn": [
+    "cat_system_tools_windows"
+  ],
+  "tags": [
+    "mouse",
+    "scrolling",
+    "window-management",
+    "windows-to-mac"
+  ],
+  "license": "proprietary",
+  "platforms": [
+    "macos"
+  ],
+  "images": [
+    {
+      "file": "home.webp",
+      "alt": "Glide Home showing gesture activity, usage statistics and a practice area with a matched gesture."
+    },
+    {
+      "file": "gestures.webp",
+      "alt": "Gesture Rules showing mouse strokes for Back, Forward, Close Current Tab or Window, and Switch Windows."
+    }
+  ]
+}
