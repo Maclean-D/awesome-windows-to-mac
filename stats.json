@@ -1,46 +1,46 @@
 {
   "alttab": {
-    "stars": 16674,
+    "stars": 16696,
     "archived": false
   },
   "amethyst": {
-    "stars": 16370,
+    "stars": 16373,
     "archived": false
   },
   "coteditor": {
-    "stars": 8800,
+    "stars": 8820,
     "archived": false
   },
   "dockdoor": {
-    "stars": 6716,
+    "stars": 6739,
     "archived": false
   },
   "double-commander": {
-    "stars": 4954,
+    "stars": 4989,
     "archived": false
   },
   "homebrew": {
-    "stars": 50637,
+    "stars": 50655,
     "archived": false
   },
   "ice": {
-    "stars": 30278,
+    "stars": 30294,
     "archived": false
   },
   "karabiner-elements": {
-    "stars": 23273,
+    "stars": 23307,
     "archived": false
   },
   "linearmouse": {
-    "stars": 7358,
+    "stars": 7398,
     "archived": false
   },
   "loop": {
-    "stars": 12148,
+    "stars": 12169,
     "archived": false
   },
   "maccy": {
-    "stars": 22758,
+    "stars": 22811,
     "archived": false
   },
   "macpad": {
@@ -48,19 +48,23 @@
     "archived": false
   },
   "mos": {
-    "stars": 22203,
+    "stars": 22246,
     "archived": false
   },
   "mucommander": {
-    "stars": 1299,
+    "stars": 1303,
     "archived": false
   },
   "rectangle": {
-    "stars": 30542,
+    "stars": 30578,
+    "archived": false
+  },
+  "riffle": {
+    "stars": 32,
     "archived": false
   },
   "stats": {
-    "stars": 44158,
+    "stars": 44302,
     "archived": false
   },
   "textida": {
@@ -68,7 +72,7 @@
     "archived": false
   },
   "utm": {
-    "stars": 37420,
+    "stars": 37661,
     "archived": false
   }
 }
