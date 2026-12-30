@@ -1,0 +1,16 @@
+{
+  "name": "Folia for Mac",
+  "url": "https://www.foliapad.com/",
+  "description": "Notepad for plain text and Markdown that lets you edit text files from Windows in place and send them back without converting them.",
+  "kind": "software",
+  "section": "text-editors",
+  "tags": [
+    "text-editor",
+    "markdown",
+    "windows-to-mac"
+  ],
+  "license": "proprietary",
+  "platforms": [
+    "macos"
+  ]
+}
